@@ -10,3 +10,6 @@ All possible game mechanics for The Little Match Girl are detailed here.
  - Scares Monsters
  - Striking a Match stops the players health from degenerating for as long as it is lit/limited time.
  - Striking a Match detours Monsters for as long as it is lit/limited time
+
+**[Chain]**
+ - Player chained to Match Girl
