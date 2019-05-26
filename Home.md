@@ -1,3 +1,2 @@
 Welcome to the LittleMatchGirlGame wiki!
 
-[RT] trying to figure out how this thing works...
